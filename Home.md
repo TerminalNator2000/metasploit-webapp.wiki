@@ -1,4 +1,4 @@
-**Title**: Metasploit Web Interface Wiki
+![](https://github.com/TerminalNator2000/metasploit-webapp/blob/master/static/images/latest_image.jpeg)
 
 ---
 
